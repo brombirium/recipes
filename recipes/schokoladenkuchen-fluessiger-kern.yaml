@@ -17,7 +17,6 @@ ingredients:
   - {amount: 90, unit: g, name: Mehl}
   - {amount: 225, unit: g, name: Zucker}
   - {name: Butter, note: für die Förmchen}
-  - {name: Doppelrahm, note: zum Servieren}
 steps:
   - {title: Schmelzen, text: "Schokolade und Butter im Wasserbad schmelzen."}
   - {title: Mischen, text: "Eier und Zucker verrühren und unter die Schoko-Butter-Mischung rühren. Das Mehl dazugeben und alles glatt vermengen."}

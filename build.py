@@ -40,16 +40,16 @@ QUICK_MAX_MIN = 30
 UI = {
     "en": dict(ingredients="Ingredients", method="Method", tips="Tips", serves="Serves", min="min",
                difficulty={"easy": "Easy", "medium": "Medium", "hard": "Hard"},
-               bring="Shopping with Bring!",
+               scaled_note="Amounts in the method are not scaled.", bring="Shopping with Bring!",
                bring_text="Use the import button below to send this recipe's ingredients to Bring!.",
-               bring_fallback='If the button doesn\'t appear, try the <a href="{deeplink}">Bring! recipe importer</a>.',
-               adapted="Adapted from", all="All recipes", no_image="No photo yet", from_="from"),
+               bring_fallback='If the button doesn\'t appear, try the <a id="bring-fallback" href="{deeplink}">Bring! recipe importer</a>.',
+               portions="servings", adapted="Adapted from", all="All recipes", no_image="No photo yet", from_="from"),
     "de": dict(ingredients="Zutaten", method="Zubereitung", tips="Tipps", serves="Für", min="Min.",
                difficulty={"easy": "Einfach", "medium": "Mittel", "hard": "Anspruchsvoll"},
-               bring="Einkaufen mit Bring!",
+               scaled_note="Mengen in der Zubereitung werden nicht angepasst.", bring="Einkaufen mit Bring!",
                bring_text="Mit dem Button unten landen die Zutaten dieses Rezepts auf deiner Bring!-Liste.",
-               bring_fallback='Falls der Button nicht erscheint, probiere den <a href="{deeplink}">Bring!-Rezeptimport</a>.',
-               adapted="Angepasst von", all="Alle Rezepte", no_image="Noch kein Foto", from_="von"),
+               bring_fallback='Falls der Button nicht erscheint, probiere den <a id="bring-fallback" href="{deeplink}">Bring!-Rezeptimport</a>.',
+               portions="Portionen", adapted="Angepasst von", all="Alle Rezepte", no_image="Noch kein Foto", from_="von"),
 }
 INDEX_UI = {
     "en": dict(title="Recipes", search="Search recipes, ingredients, tags…", empty="No recipes match.",
@@ -79,6 +79,40 @@ def amount_str(v):
     if isinstance(v, float) and v.is_integer():
         v = int(v)
     return str(v)
+
+
+_FRAC_VAL = {"¼": 0.25, "½": 0.5, "¾": 0.75, "⅓": 1 / 3, "⅔": 2 / 3, "⅛": 0.125}
+
+
+def parse_amount(v):
+    """Return (lo, hi) numbers for a scalable amount, or None. Handles 250, 1.5, '¼', '1 ½', '1/2', '8–10'."""
+    if v is None or isinstance(v, bool):
+        return None
+    if isinstance(v, (int, float)):
+        return (float(v), float(v))
+    parts = re.split(r"\s*[–-]\s*", str(v).strip())
+    if len(parts) > 2:
+        return None
+    vals = []
+    for part in parts:
+        total = 0.0
+        for tok in part.split():
+            tok_vals = []
+            for ch in re.findall(r"[¼½¾⅓⅔⅛]|\d+(?:[.,]\d+)?(?:/\d+)?", tok):
+                if ch in _FRAC_VAL:
+                    tok_vals.append(_FRAC_VAL[ch])
+                elif "/" in ch:
+                    a, b = ch.split("/")
+                    tok_vals.append(float(a) / float(b))
+                else:
+                    tok_vals.append(float(ch.replace(",", ".")))
+            if not tok_vals:
+                return None
+            total += sum(tok_vals)
+        if not part.strip():
+            return None
+        vals.append(total)
+    return (vals[0], vals[-1])
 
 
 def load_recipe(path: Path) -> dict:
@@ -182,6 +216,17 @@ def ing_display(it):
     return line + (f", {it['note']}" if it.get("note") else "")
 
 
+def ing_li(it):
+    """<li> content; the amount is wrapped so the page script can scale it."""
+    rest = " ".join(p for p in [it.get("unit") or "", it["name"]] if p) + (f", {it['note']}" if it.get("note") else "")
+    am = amount_str(it.get("amount"))
+    if not am:
+        return e(rest)
+    rng = parse_amount(it.get("amount"))
+    attrs = f' data-lo="{rng[0]:.6g}" data-hi="{rng[1]:.6g}"' if rng else ""
+    return f'<span class="amt"{attrs}>{e(am)}</span> {e(rest)}'
+
+
 def ing_bring(it, lang):
     """Clean German line for the JSON-LD (what Bring! imports)."""
     amount = amount_str(it.get("amount"))
@@ -251,9 +296,46 @@ def eyebrow(r):
     return " · ".join(diet + course)
 
 
+SCALE_JS = """
+(function(){
+var box=document.querySelector('.scale');if(!box)return;
+var base=+box.dataset.base,n=base,out=box.querySelector('.scale-n'),note=document.querySelector('.scale-note'),
+amts=[].slice.call(document.querySelectorAll('.amt[data-lo]')),
+sn=document.querySelectorAll('.serves-n'),fb=document.getElementById('bring-fallback');
+var F=[[0.25,'¼'],[1/3,'⅓'],[0.5,'½'],[2/3,'⅔'],[0.75,'¾']];
+function fmt(x){
+ if(x>=10)return String(Math.round(x));
+ var w=Math.floor(x),f=x-w,best=null;
+ if(f<0.06)return String(w||Math.round(x*10)/10);
+ if(f>0.94)return String(w+1);
+ F.forEach(function(p){if(Math.abs(p[0]-f)<0.03)best=p[1]});
+ if(best)return (w?w+' ':'')+best;
+ return String(Math.round(x*10)/10).replace('.',',');
+}
+function render(){
+ var k=n/base;
+ amts.forEach(function(a){
+  var lo=+a.dataset.lo*k,hi=+a.dataset.hi*k;
+  a.textContent=n===base?a.dataset.orig:(lo===hi||fmt(lo)===fmt(hi)?fmt(lo):fmt(lo)+'–'+fmt(hi));
+ });
+ out.textContent=n;[].forEach.call(sn,function(s){s.textContent=n});
+ if(note)note.hidden=(n===base);
+ if(fb)fb.href=box.dataset.deeplink+'&baseQuantity='+base+'&requestedQuantity='+n;
+ var bw=window.bringwidgets&&window.bringwidgets.import;
+ if(bw&&bw.setRequestedQuantity)try{bw.setRequestedQuantity(n)}catch(e){}
+}
+amts.forEach(function(a){a.dataset.orig=a.textContent});
+box.addEventListener('click',function(ev){
+ var b=ev.target.closest('.step');if(!b)return;
+ n=Math.min(24,Math.max(1,n+ +b.dataset.d));render();
+});
+})();
+"""
+
+
 def render_recipe(r):
     lang, T = r["lang"], UI[r["lang"]]
-    meta = [f"{T['serves']} {r['servings']}", fmt_time(r["total_min"], lang)]
+    meta = [f"{T['serves']} @@N@@", fmt_time(r["total_min"], lang)]
     if r.get("difficulty"):
         meta.append(T["difficulty"][r["difficulty"]])
     sub = (r["subtitle"] + " · " if r.get("subtitle") else "") + " · ".join(meta)
@@ -267,7 +349,7 @@ def render_recipe(r):
     for gname, items in r["_groups"]:
         if gname:
             ing_html += f"<h3>{e(gname)}</h3>"
-        ing_html += "<ul>" + "".join(f"<li>{e(ing_display(i))}</li>" for i in items) + "</ul>"
+        ing_html += "<ul>" + "".join(f"<li>{ing_li(i)}</li>" for i in items) + "</ul>"
 
     steps_html = "".join(
         "<li>" + (f"<strong>{e(s['title'])}.</strong> " if s["title"] else "") + e(s["text"]) + "</li>"
@@ -304,12 +386,15 @@ def render_recipe(r):
 <body><main>{hero}<article>
 <p class="back"><a href="../">← {T['all']}</a></p>
 <div class="eyebrow">{e(eyebrow(r))}</div><h1>{e(r['title'])}</h1>
-<p class="meta">{e(sub)}</p>
+<p class="meta">{e(sub).replace("@@N@@", '<span class="serves-n">' + str(r["servings"]) + "</span>")}</p>
 <div class="bring"><strong>{T['bring']}</strong><p>{T['bring_text']}</p>
-<script async="async" src="https://platform.getbring.com/widgets/import.js"></script><div data-bring-import="" style="display:none"></div>
+<script async="async" src="https://platform.getbring.com/widgets/import.js"></script><div data-bring-import="" data-bring-base-quantity="{r['servings']}" data-bring-requested-quantity="{r['servings']}" style="display:none"></div>
 <p><small>{T['bring_fallback'].format(deeplink=e(deeplink(r)))}</small></p></div>
-<h2>{T['ingredients']}</h2>{ing_html}<h2>{T['method']}</h2><ol>{steps_html}</ol>{tail}
-</article></main></body></html>
+<h2>{T['ingredients']}</h2>
+<div class="scale" data-base="{r['servings']}" data-deeplink="{e(deeplink(r))}"><span>{T['serves']}</span> <button type="button" class="step" data-d="-1" aria-label="−">−</button><output class="scale-n" aria-live="polite">{r['servings']}</output><button type="button" class="step" data-d="1" aria-label="+">+</button> <span>{T['portions']}</span></div>
+<p class="scale-note" hidden><small>{T['scaled_note']}</small></p>{ing_html}<h2>{T['method']}</h2><ol>{steps_html}</ol>{tail}
+</article></main>
+<script>{SCALE_JS}</script></body></html>
 """
 
 
