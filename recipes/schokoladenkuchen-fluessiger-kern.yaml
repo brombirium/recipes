@@ -1,0 +1,26 @@
+id: schokoladenkuchen-fluessiger-kern
+lang: de
+title: Schokoladenkuchen mit flüssigem Kern
+subtitle: Schokoküchlein mit Doppelrahm
+description: Kleine Schokoladenküchlein, die in der Mitte flüssig bleiben, serviert mit Doppelrahm.
+servings: 8
+prep_min: 20
+cook_min: 12
+difficulty: easy
+tags: [dessert, baking, vegetarian]
+source: https://www.gaultmillau.ch/atelier-caminada/schokoladenkuchen-mit-flussigem-kern-170619
+ingredients:
+  - {amount: 170, unit: g, name: Bitterschokolade}
+  - {amount: 225, unit: g, name: Butter}
+  - {amount: 6, name: Eier}
+  - {amount: 90, unit: g, name: Mehl}
+  - {amount: 225, unit: g, name: Zucker}
+  - {name: Butter, note: für die Förmchen}
+  - {name: Doppelrahm, note: zum Servieren}
+steps:
+  - {title: Schmelzen, text: "Schokolade und Butter im Wasserbad schmelzen."}
+  - {title: Mischen, text: "Eier und Zucker verrühren und unter die Schoko-Butter-Mischung rühren. Das Mehl dazugeben und alles glatt vermengen."}
+  - {title: Kühlen, text: "Den Teig kühl stellen. Das geht auch gut im Voraus."}
+  - {title: Backen, text: "Förmchen ausbuttern und den Teig einfüllen. Bei 210 °C 8–12 Minuten backen, je nach Grösse der Förmchen. Die Mitte muss flüssig bleiben."}
+  - {title: Servieren, text: "Mit Doppelrahm servieren."}
+tips: Die Backzeit hängt stark von der Förmchengrösse ab. Im Zweifel ein Küchlein früh testen, der Rand sollte fest, die Mitte weich sein.
