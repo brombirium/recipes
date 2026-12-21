@@ -1,0 +1,36 @@
+id: spinach-ricotta-gnudi
+lang: en
+title: Spinach & Ricotta Gnudi
+subtitle: Brown sage butter & toasted hazelnuts
+description: Soft spinach and ricotta dumplings served with brown sage butter and toasted hazelnuts.
+servings: 2
+prep_min: 30
+cook_min: 20
+difficulty: medium
+tags: [main, vegetarian]
+image_credit: The image is AI-generated.
+ingredients:
+  - {amount: 250, unit: g, name: ricotta, name_de: Ricotta, note: well drained}
+  - {amount: 200, unit: g, name: fresh spinach, name_de: frischer Spinat, note: or 100 g frozen}
+  - {amount: 1, name: egg yolk, name_de: Eigelb}
+  - {amount: 35, unit: g, name: grated vegetarian hard cheese, name_de: geriebener Hartkäse (vegetarisch)}
+  - {amount: 40, unit: g, name: plain flour, name_de: Mehl, note: plus extra for shaping}
+  - {amount: ¼, unit: tsp, name: grated nutmeg, name_de: Muskatnuss, unit_de: TL}
+  - {name: salt, name_de: Salz}
+  - {name: black pepper, name_de: Pfeffer}
+  - {amount: 50, unit: g, name: unsalted butter, name_de: Butter}
+  - {amount: 8–10, name: fresh sage leaves, name_de: frische Salbeiblätter}
+  - {amount: 25, unit: g, name: hazelnuts, name_de: Haselnüsse, note: roughly chopped}
+  - {amount: ½, name: lemon, name_de: Zitrone, note: zest and juice}
+  - {name: extra vegetarian hard cheese to serve, name_de: Hartkäse (vegetarisch) zum Servieren}
+steps:
+  - {title: Drain ricotta, text: "If wet, drain in a sieve for 15–20 minutes."}
+  - {title: Prepare spinach, text: "Wilt in a pan with a splash of water for 2–3 minutes. Cool, squeeze very dry and chop finely."}
+  - {title: Mix, text: "Combine ricotta, spinach, yolk, cheese, nutmeg, salt and pepper. Fold in flour. Mixture should be soft but scoopable; chill 10 minutes if needed."}
+  - {title: Shape and test, text: "With floured hands, shape 10–12 small oval dumplings. Test one in gently simmering salted water. If it falls apart, add 1 tbsp flour to the rest."}
+  - {title: Toast nuts, text: "Toast hazelnuts in a dry pan for 3–4 minutes, then set aside."}
+  - {title: Poach, text: "Simmer gnudi gently in batches for about 3–4 minutes, until floating and set. Lift out with a slotted spoon."}
+  - {title: Brown butter, text: "Melt butter in a frying pan with sage until nutty and golden-brown, about 2–4 minutes. Watch carefully."}
+  - {title: Finish, text: "Coat gnudi gently in sage butter for 30–60 seconds. Add lemon zest and a few drops of juice; top with nuts, cheese and pepper."}
+tips: Dry spinach thoroughly; use as little flour as possible for light gnudi. Shape up to 4 hours ahead and refrigerate on a floured tray. Serve with a simple green salad.
+notes: For a strictly vegetarian meal, choose hard cheese made with vegetarian/microbial rennet.

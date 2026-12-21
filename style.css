@@ -1,0 +1,36 @@
+:root{color-scheme:light;font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#27332b;background:#f7f6f0}
+*{box-sizing:border-box}
+body{margin:0}
+main{max-width:790px;margin:auto;background:#fff;min-height:100vh;padding:0 0 3rem}
+.hero{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.hero.placeholder{display:flex;align-items:center;justify-content:center;padding:2rem;text-align:center;background:linear-gradient(135deg,#dfe9dc,#eef4ec);color:#627e65;font-family:Georgia,serif;font-size:clamp(1.4rem,4vw,2.2rem)}
+article{padding:1.6rem 2.2rem}
+h1{font-family:Georgia,serif;font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:.5rem 0}
+h2{font-family:Georgia,serif;margin-top:2rem}
+h3{font-family:Georgia,serif;margin:1.4rem 0 .2rem}
+a{color:#265f32}
+.back{margin:0;font-size:.9rem}
+.eyebrow{color:#627e65;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.75rem}
+.meta{color:#67716b}
+.bring{margin:1.5rem 0;padding:1rem;border-radius:12px;background:#eef4ec}
+li{margin:.6rem 0;line-height:1.5}
+ul{columns:2}
+small{color:#65736b}
+
+/* index */
+.index input{width:100%;padding:.7rem 1rem;font-size:1rem;border:1px solid #cdd8cb;border-radius:10px;margin:.8rem 0}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{font:inherit;font-size:.85rem;padding:.3rem .8rem;border:1px solid #cdd8cb;border-radius:99px;background:#fff;color:#27332b;cursor:pointer}
+.chip.on{background:#265f32;border-color:#265f32;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem}
+.card{display:block;border:1px solid #e0e6de;border-radius:12px;overflow:hidden;text-decoration:none;color:inherit}
+.card[hidden]{display:none}
+.card img,.card .thumb{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.thumb.placeholder{background:linear-gradient(135deg,#dfe9dc,#eef4ec)}
+.card-body{padding:.8rem 1rem 1rem}
+.card h2{font-size:1.1rem;margin:0 0 .3rem}
+.card .meta,.card .tags{margin:.2rem 0;font-size:.85rem}
+.tags span{display:inline-block;margin:.1rem .3rem .1rem 0;padding:.1rem .5rem;border-radius:99px;background:#eef4ec;color:#265f32;font-size:.75rem}
+
+@media(max-width:550px){article{padding:1.2rem}ul{columns:1}}
+@media print{body{background:#fff}main{max-width:none}.hero{max-height:220px}.bring,.back{display:none}article{padding:0 1rem}h2{margin-top:1rem}}
