@@ -1,0 +1,40 @@
+id: wurzelgemuese-im-teig
+lang: de
+title: Wurzelgemüse im Teig
+subtitle: Mit Lauch, Frischkäse und Aprikosen
+description: Geröstetes Wurzelgemüse mit einer Lauch-Frischkäse-Aprikosen-Füllung, in Blätterteig gebacken.
+servings: 4
+prep_min: 30
+cook_min: 65
+difficulty: medium
+tags: [main, vegetarian]
+source: https://fooby.ch/de/rezepte/22101/wurzelgemuese-im-teig
+ingredients:
+  - group: Wurzelgemüse
+    items:
+      - {amount: 300, unit: g, name: Petersilienwurzeln, note: "geschält, längs halbiert"}
+      - {amount: 300, unit: g, name: Rüebli, note: "längs geviertelt"}
+      - {amount: 200, unit: g, name: Topinambur, note: "geschält, in Stängelchen"}
+      - {amount: 2, unit: EL, name: Olivenöl}
+      - {amount: ¾, unit: TL, name: Salz}
+  - group: Füllung
+    items:
+      - {amount: 2, unit: EL, name: Olivenöl}
+      - {amount: 2, name: Knoblauchzehen, note: "gepresst"}
+      - {amount: 1, name: roter Peperoncino, note: "fein geschnitten"}
+      - {amount: 300, unit: g, name: Lauch, note: "in feinen Ringen"}
+      - {amount: 150, unit: g, name: Kräuter-Frischkäse}
+      - {amount: 50, unit: g, name: saure getrocknete Aprikosen, note: "fein gehackt"}
+      - {amount: ¼, unit: TL, name: Salz}
+  - group: Teig
+    items:
+      - {amount: 1, name: rechteckiger Blätterteig, note: "ca. 25 × 42 cm"}
+      - {amount: 1, name: Ei, note: "verklopft"}
+      - {amount: 1, unit: TL, name: Fleur de Sel}
+steps:
+  - {title: Gemüse rösten, text: "Petersilienwurzeln, Rüebli und Topinambur mit dem Öl auf einem mit Backpapier belegten Blech mischen und salzen. Etwa 30 Minuten in der Ofenmitte bei 200 °C rösten, dann etwas abkühlen lassen."}
+  - {title: Füllung, text: "Öl in einer beschichteten Pfanne erwärmen, Knoblauch und Peperoncino andämpfen. Den Lauch zugeben und etwa 7 Minuten dämpfen. Frischkäse und Aprikosen untermischen und salzen."}
+  - {title: Teig vorbereiten, text: "Den Teig samt Backpapier auf einem Blech ausrollen. Auf der Schmalseite einen etwa 4 cm breiten Streifen abschneiden und für die Garnitur kühl stellen."}
+  - {title: Füllen, text: "Drei Viertel der Füllung auf dem Teig verteilen, das Wurzelgemüse darauflegen und die restliche Füllung darüber streichen. Den Teigrand mit wenig Ei bestreichen, locker über das Gemüse legen und gut andrücken."}
+  - {title: Garnieren, text: "Aus dem beiseitegestellten Streifen Sterne ausstechen und auf die Naht legen. Den Teig mit dem restlichen Ei bestreichen und mit Fleur de Sel bestreuen."}
+  - {title: Backen, text: "Etwa 35 Minuten in der unteren Ofenhälfte bei 220 °C backen. Herausnehmen und in Tranchen schneiden."}

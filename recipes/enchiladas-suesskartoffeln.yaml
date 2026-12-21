@@ -1,0 +1,43 @@
+id: enchiladas-suesskartoffeln
+lang: de
+title: Enchiladas mit Süsskartoffeln
+subtitle: Mit schwarzen Bohnen, ergibt 10 Enchiladas
+description: Überbackene Maistortillas mit Süsskartoffel-Bohnen-Füllung, Salsa verde und Käse.
+servings: 4
+prep_min: 30
+cook_min: 65
+difficulty: medium
+tags: [main, vegetarian]
+source: https://cookieandkate.com/black-bean-sweet-potato-enchiladas/
+ingredients:
+  - group: Füllung
+    items:
+      - {amount: 570, unit: g, name: Süsskartoffeln}
+      - {name: Olivenöl, note: "zum Bestreichen"}
+      - {amount: 425, unit: g, name: schwarze Bohnen, note: "Abtropfgewicht"}
+      - {amount: 110, unit: g, name: Monterey-Jack-Käse}
+      - {amount: 50, unit: g, name: Feta, note: "zerbröckelt"}
+      - {amount: 220, unit: g, name: grüne Chilis, note: "gewürfelt"}
+      - {amount: 1, name: mittelgrosse Jalapeño, note: "gehackt"}
+      - {amount: 2, name: Knoblauchzehen}
+      - {amount: 2, unit: EL, name: Limettensaft}
+      - {amount: ½, unit: TL, name: Chilipulver}
+      - {amount: ¼, unit: TL, name: Cayennepfeffer}
+      - {name: Salz}
+      - {name: Pfeffer}
+  - group: Übrige Zutaten
+    items:
+      - {amount: 450, unit: g, name: Salsa verde}
+      - {amount: 10, name: Maistortillas}
+      - {amount: 110, unit: g, name: Monterey-Jack-Käse, note: "zum Überbacken"}
+      - {amount: 2, unit: EL, name: Sauerrahm}
+      - {amount: 1, name: rote Zwiebel, note: "gehackt"}
+      - {name: Koriander, note: "gehackt"}
+steps:
+  - {title: Süsskartoffeln backen, text: "Ofen auf 200 °C Ober-/Unterhitze vorheizen und ein Blech mit Backpapier auslegen. Die Süsskartoffeln längs halbieren, die Schnittflächen leicht mit Öl bestreichen und mit der Schnittfläche nach unten 30–35 Minuten weich backen. Den Ofen anlassen."}
+  - {title: Form vorbereiten, text: "Etwa 120 ml Salsa verde in eine Gratinform (ca. 23 × 33 cm) geben, sodass der Boden leicht bedeckt ist."}
+  - {title: Füllung mischen, text: "Alle übrigen Zutaten für die Füllung in einer Schüssel vermengen."}
+  - {title: Süsskartoffeln zugeben, text: "Das Fruchtfleisch aus den abgekühlten Süsskartoffeln lösen, grob zerdrücken, zur Füllung geben und mit Salz und Pfeffer abschmecken."}
+  - {title: Füllen, text: "Die Tortillas erwärmen, damit sie nicht brechen, und in ein Küchentuch wickeln. Je etwa 120 ml Füllung mittig auf die Tortillas geben, einrollen und mit der Naht nach unten in die Form legen."}
+  - {title: Überbacken, text: "Mit der restlichen Salsa verde und dem Käse bestreuen und 25–35 Minuten backen, bis die Sauce blubbert und der Käse goldbraun ist."}
+  - {title: Servieren, text: "5 Minuten abkühlen lassen. Sauerrahm mit etwas Wasser giessbar rühren, über die Enchiladas träufeln und mit Koriander und roter Zwiebel garnieren."}

@@ -1,0 +1,34 @@
+id: chili-sin-carne
+lang: de
+title: Chili sin Carne
+subtitle: Mit Bulgur, zwei Bohnensorten und dunkler Schokolade
+description: Würziges vegetarisches Chili mit Kidney- und Borlottibohnen, Bulgur und einem Stück dunkler Schokolade.
+servings: 4
+prep_min: 20
+cook_min: 35
+difficulty: easy
+tags: [main, vegetarian]
+source: https://migusto.migros.ch/de/rezepte/chili-sin-carne
+ingredients:
+  - {amount: 1, name: Zwiebel}
+  - {amount: 2, name: Knoblauchzehen}
+  - {amount: 1, name: kleine Chilischote}
+  - {amount: 140, unit: g, name: Karotten}
+  - {amount: 200, unit: g, name: Peperoni}
+  - {amount: 1, unit: EL, name: Olivenöl}
+  - {amount: 2, unit: EL, name: Tomatenpüree}
+  - {amount: 1, unit: Dose, name: gehackte geschälte Tomaten, note: "400 g"}
+  - {amount: 50, unit: g, name: Bulgur}
+  - {amount: 4, unit: dl, name: Gemüsebouillon}
+  - {amount: 1, unit: TL, name: Salz}
+  - {amount: ½, unit: TL, name: Pfeffer}
+  - {amount: 30, unit: g, name: extradunkle Schokolade, note: "72 %"}
+  - {amount: 1, unit: Dose, name: Kidneybohnen, note: "435 g, abgetropft 310 g"}
+  - {amount: 1, unit: Dose, name: Borlottibohnen, note: "400 g, abgetropft 250 g"}
+  - {amount: 1, unit: Bund, name: Petersilie}
+steps:
+  - {title: Vorbereiten, text: "Zwiebel und Knoblauch fein hacken. Die Chilischote halbieren, entkernen und fein hacken. Karotten fein würfeln, Peperoni entkernen und würfeln."}
+  - {title: Andünsten, text: "Öl in einer Pfanne erhitzen. Zwiebel, Knoblauch und Chili andünsten, dann Karotten, Peperoni und Tomatenpüree zugeben und etwa 3 Minuten mitdünsten."}
+  - {title: Aufgiessen, text: "Tomaten und Bulgur beifügen, mit der Bouillon ablöschen, würzen. Die Schokolade in Stücken zugeben und unter Rühren schmelzen lassen."}
+  - {title: Köcheln, text: "Die Bohnen abgiessen, abspülen und abtropfen lassen, dann zum Chili geben. Bei kleiner Hitze zugedeckt etwa 25 Minuten köcheln."}
+  - {title: Servieren, text: "Petersilie abzupfen und dazu servieren."}

@@ -1,0 +1,29 @@
+id: poolish-brot
+lang: de
+title: Poolish-Brot aus dem Dutch Oven
+subtitle: Mit Ruchmehl, Vollkornmehl und Sesam
+description: Aromatisches Brot mit 20 Stunden gereiftem Poolish, mit nassen Händen gefaltet und im Dutch Oven gebacken.
+servings: 1
+prep_min: 30
+cook_min: 43
+rest_min: 1360
+difficulty: medium
+tags: [baking]
+ingredients:
+  - {amount: 220, unit: g, name: Weissmehl, note: "davon 120 g im Poolish"}
+  - {amount: 250, unit: g, name: Ruchmehl, note: "davon 30 g im Poolish"}
+  - {amount: 50, unit: g, name: Vollkornmehl}
+  - {amount: 30, unit: g, name: Sesam}
+  - {amount: 430, unit: g, name: Wasser, note: "150 g für den Poolish, 280 g (36 °C) für den Teig"}
+  - {amount: 2, unit: g, name: Trockenhefe, note: "plus 2 Prisen für den Poolish"}
+  - {amount: 15, unit: g, name: Salz}
+steps:
+  - {title: Poolish, text: "150 g Wasser, 2 Prisen Hefe und 150 g Mehl (120 g Weiss- und 30 g Ruchmehl) verrühren. Zugedeckt etwa 20 Stunden gehen lassen, eher etwas weniger."}
+  - {title: Teig ansetzen, text: "280 g lauwarmes Wasser (36 °C), 2 g Hefe und den ganzen Poolish verrühren. Die restlichen 400 g Mehl (100 g Weiss-, 220 g Ruch-, 50 g Vollkornmehl und 30 g Sesam) mit dem Salz zugeben."}
+  - {title: Kneten, text: "Mit nassen Händen 90 Sekunden durchdrücken, zudecken und 30 Minuten ruhen lassen."}
+  - {title: Falten, text: "Mit nassen Händen 10-mal tuck & fold, dann 10-mal scoop & rotate und zu einer Kugel formen. Zudecken und 30 Minuten ruhen lassen. Den Vorgang einmal wiederholen und danach 1 Stunde ruhen lassen."}
+  - {title: Formen, text: "Den Teig aus der Schüssel nehmen, 10-mal tuck & fold around und 5-mal opposing tuck & cross. Wenden und zu einer Kugel formen."}
+  - {title: Gehen lassen, text: "Mit der schönen Seite nach unten in ein bemehltes Gärkörbchen legen und 30–50 Minuten gehen lassen."}
+  - {title: Vorheizen, text: "Den Dutch Oven im Ofen auf 260 °C aufheizen."}
+  - {title: Backen, text: "Den Teig in den heissen Topf geben und mit der Schere tief einschneiden. Zugedeckt 18 Minuten bei 250 °C backen, dann den Deckel entfernen und weitere 25 Minuten backen."}
+tips: Die Mehlmischung lässt sich anpassen. Die genaue Mischung für den Poolish ist nicht fix (Vollkornmehl eventuell dazu).

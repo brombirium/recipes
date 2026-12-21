@@ -1,0 +1,50 @@
+id: tarte-tatin-aepfel
+lang: de
+title: Tarte Tatin de Pommes
+subtitle: 18 cm Form, Zubereitung über zwei Tage
+description: Tarte Tatin mit langsam geschmorten Apfelschichten, Karamell, knusprigem Blätterteigboden und gefrorener Vanille-Creme.
+servings: 6
+prep_min: 120
+cook_min: 240
+rest_min: 960
+difficulty: hard
+tags: [dessert, baking]
+source: https://www.youtube.com/watch?v=L6HGb6B1N_0
+ingredients:
+  - group: Karamell
+    items:
+      - {amount: 200, unit: g, name: Puderzucker}
+      - {amount: 50, unit: g, name: Butter}
+      - {amount: 0.5–1, unit: g, name: Salz}
+      - {amount: 25, unit: g, name: Olivenöl}
+  - group: Äpfel
+    items:
+      - {amount: 10–12, name: Äpfel Pink Lady}
+      - {amount: 25, unit: g, name: Olivenöl}
+  - group: Boden
+    items:
+      - {amount: 1, name: Blätterteig}
+      - {amount: 25, unit: g, name: Puderzucker}
+  - group: Creme
+    items:
+      - {amount: 2, unit: g, name: Gelatine}
+      - {amount: 12, unit: g, name: Wasser}
+      - {amount: 55, unit: g, name: weisse Schokolade}
+      - {amount: 1, name: Vanilleschote, note: "oder Vanillepaste"}
+      - {amount: 275, unit: g, name: Vollrahm}
+  - group: Fertigstellen
+    items:
+      - {name: Olivenöl, note: "zum Bestreichen"}
+steps:
+  - {title: Karamell (1 Tag vorher), text: "Einen Topf auf mittlere Hitze stellen und wenig Zucker einstreuen. Wenn er fast karamellisiert ist, wieder etwas Zucker zugeben und so weitermachen, bis alles karamellisiert ist. Den Topf dabei schwenken, nicht rühren. Herd ausschalten, Butter in drei Portionen mit dem Schwingbesen einrühren und emulgieren, dann Salz zugeben."}
+  - {title: Karamell in die Form, text: "Das Karamell in die Form geben und mit Olivenöl überdecken."}
+  - {title: Äpfel schneiden (1 Tag vorher), text: "Die Äpfel schälen und in dünne Bahnen schneiden (mit 2 Spiessen und einem Messer). Aufrollen, in die Form (Silikon, 18 cm ideal) setzen und mit Olivenöl beträufeln."}
+  - {title: Äpfel schmoren, text: "45 Minuten bei 160 °C ohne Umluft backen. Herausnehmen und von oben andrücken, sodass Öl und Karamell herausquellen. Mit Backpapier abdecken, mit einem Gitter beschweren und bei 160 °C weiterbacken. Nach 45 Minuten prüfen, danach alle 45 Minuten, bis zu 2 Stunden. Das Ergebnis soll dunkelbraun und nicht mehr klar sein."}
+  - {title: Abkühlen, text: "Nochmals andrücken und über Nacht auf Raumtemperatur abkühlen lassen."}
+  - {title: Boden, text: "Den Blätterteig zuschneiden, oben und unten mit Backpapier abdecken und beschweren (Gitter). 30–40 Minuten bei 170 °C backen. Mit Puderzucker bestäuben und mit starker Oberhitze 2–3 Minuten bei 250 °C karamellisieren."}
+  - {title: Creme vorbereiten (1 Tag vorher), text: "Gelatine mit dem Wasser mischen und 30 Minuten in den Kühlschrank stellen."}
+  - {title: Creme kochen, text: "135 g Vollrahm mit der Vanille mischen und bei mittlerer Hitze aufkochen. Gleichzeitig die weisse Schokolade im Wasserbad erwärmen. Den heissen Rahm langsam zur Schokolade giessen und emulgieren, dann die Gelatine gut einrühren."}
+  - {title: Creme kühlen, text: "140 g Vollrahm zugeben und pürieren. Bündig mit Klarsichtfolie abdecken und mindestens 6 Stunden in den Kühlschrank stellen."}
+  - {title: Creme einfrieren, text: "Die Creme langsam beginnend aufschlagen, in Förmchen (z. B. Eiswürfelformen) füllen und mindestens 4 Stunden einfrieren."}
+  - {title: Zusammensetzen, text: "Den Boden mit der Karamellseite gegen die Äpfel in die Form legen und stürzen. Zum Glänzen mit Olivenöl bepinseln."}
+tips: Karamell, Äpfel und Creme werden am Vortag zubereitet. Die Zeitangaben sind grobe Schätzungen, weil vieles parallel läuft.

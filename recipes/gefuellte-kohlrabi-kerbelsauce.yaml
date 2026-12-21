@@ -1,0 +1,38 @@
+id: gefuellte-kohlrabi-kerbelsauce
+lang: de
+title: Gefüllte Kohlrabi an Kerbelsauce
+subtitle: Mit Erbsen, Mandeln und Rahm
+description: Ausgehöhlte Kohlrabi mit einer Füllung aus Erbsen, Mandeln und Rahm, im Ofen gegart und mit Kerbelsauce serviert.
+servings: 4
+prep_min: 40
+cook_min: 70
+difficulty: medium
+tags: [main, vegetarian]
+ingredients:
+  - group: Kohlrabi und Füllung
+    items:
+      - {amount: 8, name: Kohlrabi}
+      - {amount: 1, name: Frühlingszwiebel}
+      - {amount: 1, unit: EL, name: Butter}
+      - {amount: 60, unit: g, name: Mandelblättchen}
+      - {amount: 100, unit: g, name: Erbsen, note: "TK"}
+      - {amount: 1, unit: dl, name: Doppelrahm}
+      - {name: Salz}
+      - {name: Pfeffer}
+      - {amount: 2, unit: dl, name: Gemüsebouillon}
+  - group: Kerbelsauce
+    items:
+      - {amount: 1, unit: Bund, name: Kerbel}
+      - {amount: 1, unit: EL, name: Butter, note: "weich"}
+      - {amount: 1, unit: TL, name: Mehl}
+      - {amount: 1, unit: dl, name: Rahm}
+      - {name: Salz}
+      - {name: Pfeffer}
+steps:
+  - {title: Kohlrabi vorgaren, text: "Kohlrabi rüsten und schälen, die zarten Herzblätter beiseite legen. In einer weiten Pfanne zu drei Vierteln mit Wasser bedecken, leicht salzen und zugedeckt 25–30 Minuten garen, bis sie innen noch knapp bissfest sind. Abgiessen und abkühlen lassen."}
+  - {title: Aushöhlen, text: "Von jeder Kohlrabi einen kleinen Deckel abschneiden und das Innere bis auf einen etwa ¾ cm dicken Rand ausstechen. Das Ausgehöhlte, die Deckel und die Herzblätter grob hacken."}
+  - {title: Füllung, text: "Die Frühlingszwiebel samt Grün hacken. In der Butter mit den Mandeln andünsten, dann den gehackten Kohlrabi, die Erbsen und den Doppelrahm zugeben. Zugedeckt etwa 10 Minuten bei kleiner Hitze garen und mit Salz und Pfeffer abschmecken."}
+  - {title: Füllen und backen, text: "Die Kohlrabi in eine Gratinform setzen, bergartig füllen und mit der Bouillon umgiessen. Im auf 200 °C vorgeheizten Ofen auf der zweituntersten Rille etwa 30 Minuten backen und dabei 3–4-mal mit dem Sud übergiessen."}
+  - {title: Sauce vorbereiten, text: "Den Kerbel hacken. Weiche Butter und Mehl mit einer Gabel zu einer Mehlbutter verkneten."}
+  - {title: Sauce kochen, text: "Die Kohlrabi zugedeckt im ausgeschalteten Ofen warm stellen. Den Sud mit dem Rahm aufkochen, die Mehlbutter einrühren und kurz köcheln, bis die Sauce leicht bindet. Kerbel untermischen und abschmecken."}
+  - {title: Servieren, text: "Die Sauce um und über die Kohlrabi giessen und sofort servieren."}

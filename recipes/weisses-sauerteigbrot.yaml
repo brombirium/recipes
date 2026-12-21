@@ -1,0 +1,26 @@
+id: weisses-sauerteigbrot
+lang: en
+title: White Sourdough
+subtitle: Makes 2 loaves
+description: Classic white sourdough loaves, proved in a basket or Pyrex dish and baked until deeply golden.
+servings: 2
+prep_min: 30
+cook_min: 35
+rest_min: 450
+difficulty: medium
+tags: [baking]
+ingredients:
+  - {amount: 800, unit: g, name: strong white flour, name_de: Weissmehl}
+  - {amount: 10, unit: g, name: salt, name_de: Salz}
+  - {amount: 460, unit: ml, name: water, name_de: Wasser}
+  - {amount: 320, unit: g, name: active sourdough starter, name_de: Sauerteig-Anstellgut}
+steps:
+  - {title: Mix, text: "Stir the salt through the flour in a large bowl, add the water and starter, and combine into a rough dough."}
+  - {title: Knead, text: "Knead on a clean surface for about 10 minutes, until smooth, soft and elastic. Don't add extra flour even if it feels sticky."}
+  - {title: First rise, text: "Return to the bowl, cover and leave at room temperature for 4 hours."}
+  - {title: Shape, text: "Knock the air out of the dough and shape it into a tight round."}
+  - {title: Final proof, text: "Place seam side up in a floured proving basket, cover loosely and leave for 3–3½ hours. Alternatively prove overnight in the fridge for more flavour."}
+  - {title: Preheat, text: "Heat the oven to 230 °C (210 °C fan) with a shallow tray on the bottom shelf."}
+  - {title: Score, text: "Turn the dough out onto a floured baking tray, domed side up, and score the surface up to ½ cm deep."}
+  - {title: Bake with steam, text: "Pour boiling water into the hot tray for steam and bake for 30–35 minutes, until the crust is golden and the base sounds hollow when tapped."}
+tips: A 2.5 l lidded Pyrex dish works instead of a basket. Line it with a floured tea towel, prove as above, then tip it upside down and bake covered for 25 minutes plus 25 minutes uncovered, with no steam needed. Halve the amounts for a single loaf. Feed the starter with equal weights of flour and water; it keeps in the fridge for up to 10 days.

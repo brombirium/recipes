@@ -1,0 +1,32 @@
+id: risotto-rotweinzwiebeln
+lang: de
+title: Risotto mit Rotweinzwiebeln
+description: Cremiger Risotto mit Sbrinz, serviert mit karamellisierten Rotweinzwiebeln.
+servings: 2
+prep_min: 15
+cook_min: 45
+difficulty: medium
+tags: [main, vegetarian]
+source: https://www.bettybossi.ch/de/rezepte/rezept/risotto-mit-rotweinzwiebeln-10003146/
+ingredients:
+  - group: Rotweinzwiebeln
+    items:
+      - {amount: 1, unit: EL, name: Butter}
+      - {amount: 2, name: grosse Zwiebeln, note: "in je 6 Schnitze geschnitten"}
+      - {amount: 2, unit: EL, name: Zucker}
+      - {amount: 3, unit: dl, name: Rotwein}
+      - {amount: 1, name: Lorbeerblatt}
+  - group: Risotto
+    items:
+      - {amount: 1, unit: EL, name: Butter}
+      - {amount: 250, unit: g, name: Risottoreis}
+      - {amount: 2.5, unit: dl, name: Weisswein}
+      - {amount: 7, unit: dl, name: Bouillon, note: "heiss"}
+      - {amount: 50, unit: g, name: Sbrinz, note: "gerieben"}
+steps:
+  - {title: Zwiebeln andämpfen, text: "Butter in einer beschichteten Pfanne erwärmen und die Zwiebeln darin etwa 5 Minuten andämpfen."}
+  - {title: Karamellisieren, text: "Zucker darüberstreuen und etwa 3 Minuten weiterdämpfen, bis er karamellisiert. Mit so viel Rotwein ablöschen, dass die Zwiebeln bedeckt sind, Lorbeerblatt zugeben und bei mittlerer Hitze etwa 15 Minuten köcheln."}
+  - {title: Sud einkochen, text: "Lorbeerblatt entfernen und die Zwiebeln herausnehmen. Den Sud bei grosser Hitze etwa 15 Minuten einkochen, dann die Zwiebeln nur noch kurz darin warm werden lassen."}
+  - {title: Reis andünsten, text: "Für den Risotto Butter erwärmen, den Reis zugeben und unter gelegentlichem Rühren glasig dünsten. Mit dem Weisswein ablöschen und fast vollständig einkochen."}
+  - {title: Risotto garen, text: "Die heisse Bouillon nach und nach zugiessen und unter Rühren köcheln, bis der Reis cremig und al dente ist."}
+  - {title: Fertigstellen, text: "Pfanne von der Platte nehmen, den Käse unterrühren und mit den Rotweinzwiebeln servieren."}

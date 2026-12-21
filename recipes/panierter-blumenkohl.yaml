@@ -1,0 +1,41 @@
+id: panierter-blumenkohl
+lang: de
+title: Panierter Blumenkohl
+subtitle: Knusprige Röschen mit Sauerrahm-Dip
+description: Im Ofen gebackene Blumenkohlröschen mit Panko-Parmesan-Panade und einem frischen Sauerrahm-Joghurt-Dip.
+servings: 4
+prep_min: 25
+cook_min: 20
+difficulty: easy
+tags: [side, vegetarian]
+source: https://www.youtube.com/watch?v=i5cn6Mfrz6A
+ingredients:
+  - group: Dip
+    items:
+      - {amount: 200, unit: g, name: Sauerrahm}
+      - {amount: 100, unit: g, name: Joghurt}
+      - {amount: 2, unit: EL, name: Zitronensaft}
+      - {name: Peterli}
+      - {name: Salz}
+      - {name: Pfeffer}
+  - group: Blumenkohl
+    items:
+      - {amount: 1.3, unit: kg, name: Blumenkohl}
+      - {amount: 100, unit: g, name: Weissmehl}
+      - {amount: 3, name: Eier}
+      - {amount: 150, unit: g, name: Panko-Paniermehl}
+      - {amount: 1, name: Knoblauchzehe}
+      - {amount: 5, unit: EL, name: Olivenöl}
+      - {amount: 1, unit: TL, name: italienische Kräuter, note: "getrocknet"}
+      - {amount: 2, unit: TL, name: Peterli}
+      - {amount: 50, unit: g, name: Parmesan, note: "gerieben"}
+      - {name: Salz}
+      - {name: Pfeffer}
+steps:
+  - {title: Vorheizen, text: "Ofen auf 180 °C Ober-/Unterhitze vorheizen."}
+  - {title: Dip, text: "Sauerrahm, Joghurt, Zitronensaft und Peterli verrühren, mit Salz und Pfeffer abschmecken und kühl stellen."}
+  - {title: Blumenkohl vorkochen, text: "Den Blumenkohl in Röschen teilen und 5 Minuten in kochendem Salzwasser garen. Abgiessen und im Sieb abkühlen lassen."}
+  - {title: Panade, text: "Paniermehl mit gepresstem Knoblauch, Olivenöl, Kräutern, Peterli und Parmesan mischen, würzen und in einen tiefen Teller geben."}
+  - {title: Panierstrasse, text: "Die Eier in einem zweiten Teller verquirlen, das Mehl in einen dritten geben."}
+  - {title: Panieren, text: "Die Röschen erst im Mehl, dann im Ei und zuletzt in der Panade wenden. Auf ein Blech legen."}
+  - {title: Backen, text: "15 Minuten bei 180 °C backen. Mit dem Dip servieren."}

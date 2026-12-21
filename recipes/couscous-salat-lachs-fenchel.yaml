@@ -1,0 +1,32 @@
+id: couscous-salat-lachs-fenchel
+lang: de
+title: Couscous-Salat mit Lachs & Fenchel
+description: Lauwarmer Couscous-Salat mit kurz gebratenem Lachs, rohem Fenchel und Pesto rosso.
+servings: 2
+prep_min: 15
+cook_min: 5
+rest_min: 10
+difficulty: easy
+tags: [main, salad]
+source: https://fooby.ch/de/rezepte/17731/couscous-salat-mit-lachs
+ingredients:
+  - group: Couscous
+    items:
+      - {amount: 100, unit: g, name: Couscous}
+      - {amount: 1.6, unit: dl, name: Wasser, note: "kochend"}
+      - {name: Salz}
+  - group: Salat
+    items:
+      - {amount: 200, unit: g, name: Lachsfilet}
+      - {name: Salz}
+      - {name: Pfeffer}
+      - {name: Olivenöl, note: "zum Braten"}
+      - {amount: 1, unit: EL, name: Kräuteressig}
+      - {amount: 1, unit: EL, name: Olivenöl}
+      - {amount: 100, unit: g, name: Pesto rosso}
+      - {amount: 1, name: kleiner Fenchel, note: "mit Kraut"}
+steps:
+  - {title: Couscous quellen, text: "Den Couscous mit dem Salz in eine Schüssel geben, mit kochendem Wasser übergiessen und zugedeckt quellen lassen."}
+  - {title: Lachs braten, text: "Den Lachs mit Salz und Pfeffer würzen und im heissen Öl rundum etwa 2 Minuten braten."}
+  - {title: Mischen, text: "Essig, Olivenöl und Pesto verrühren und würzen. Fenchel in feine Streifen schneiden. Couscous, Lachs, Fenchel und Pesto-Mischung vermengen."}
+  - {title: Anrichten, text: "Wenn vorhanden, mit Fenchelkraut garnieren."}

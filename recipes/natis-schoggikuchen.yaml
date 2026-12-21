@@ -1,0 +1,25 @@
+id: natis-schoggikuchen
+lang: de
+title: Natis Schoggikuchen
+subtitle: Mit gemahlenen Mandeln, aus der grossen Springform
+description: Saftiger Schokoladenkuchen mit gemahlenen Mandeln, gebacken in einer grossen Springform.
+servings: 12
+prep_min: 20
+cook_min: 30
+difficulty: easy
+tags: [dessert, baking, vegetarian]
+ingredients:
+  - {amount: 150, unit: g, name: Zucker}
+  - {amount: 4, name: Eier}
+  - {amount: 150, unit: g, name: Mandeln, note: "gemahlen"}
+  - {amount: 150, unit: g, name: schwarze Schokolade}
+  - {amount: 150, unit: g, name: Butter}
+  - {amount: 100, unit: g, name: Mehl}
+  - {amount: 1, unit: TL, name: Backpulver}
+  - {amount: 1, unit: Pk, name: Vanillezucker}
+steps:
+  - {title: Schlagen, text: "Zucker und Eier schaumig schlagen, dann die gemahlenen Mandeln unterrühren."}
+  - {title: Schmelzen, text: "Schokolade und Butter schmelzen und zur Masse geben."}
+  - {title: Mischen, text: "Mehl, Backpulver und Vanillezucker zugeben und alles gut vermengen. In die grosse Springform füllen."}
+  - {title: Backen, text: "Etwa 30 Minuten in der unteren Ofenhälfte bei 160 °C Umluft (vorgeheizt) backen."}
+tips: Gebacken wird in einer grossen Springform.

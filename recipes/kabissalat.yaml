@@ -1,0 +1,36 @@
+id: kabissalat
+lang: de
+title: Kabissalat
+subtitle: Mit Sauerrahm-Dressing
+description: Frischer Krautsalat aus Weiss- und Rotkabis mit Gemüse und einem Sauerrahm-Senf-Dressing.
+servings: 4
+prep_min: 20
+cook_min: 0
+rest_min: 15
+difficulty: easy
+tags: [salad, side, vegetarian]
+source: https://www.youtube.com/watch?v=gjrwVQyKKrk
+ingredients:
+  - group: Salat
+    items:
+      - {amount: 150, unit: g, name: Weisskabis}
+      - {amount: 150, unit: g, name: Rotkabis}
+      - {name: Frühlingszwiebeln, note: "grüner Teil"}
+      - {amount: 1, name: kleine rote Zwiebel}
+      - {amount: 1, name: rote Peperoni}
+      - {amount: 1, name: Salatgurke}
+      - {amount: 1, name: kleine Karotte}
+      - {amount: ½, name: Zitrone, note: "Saft"}
+      - {amount: 1, name: Tomate}
+  - group: Sauce
+    items:
+      - {amount: 3, unit: EL, name: Sauerrahm}
+      - {amount: 1, unit: EL, name: Mayonnaise}
+      - {amount: 1, name: Knoblauchzehe}
+      - {amount: 1, unit: TL, name: Senf}
+      - {name: Salz}
+      - {name: Pfeffer}
+steps:
+  - {title: Salat vorbereiten, text: "Den Kabis in feine Streifen schneiden. Frühlingszwiebeln, Zwiebel, Peperoni, Gurke und Tomate klein schneiden, die Karotte grob raffeln. Alles mischen und mit dem Zitronensaft beträufeln."}
+  - {title: Sauce, text: "Sauerrahm, Mayonnaise, Senf, Salz und Pfeffer verrühren, den Knoblauch dazupressen und gut vermischen."}
+  - {title: Mischen und ziehen lassen, text: "Die Sauce unter den Salat mischen und mindestens 15 Minuten im Kühlschrank ziehen lassen."}

@@ -1,0 +1,31 @@
+id: beyond-beef-bolognese
+lang: en
+title: Beyond Beef Bolognese
+subtitle: Plant-based ragù with fusilli
+description: A hearty tomato ragù made with plant-based mince, tossed through fusilli and finished with Parmigiano Reggiano.
+servings: 8
+prep_min: 5
+cook_min: 45
+difficulty: easy
+tags: [main, vegetarian]
+ingredients:
+  - {amount: 2, unit: tbsp, name: olive oil, name_de: Olivenöl, note: "plus more to finish"}
+  - {amount: 500, unit: g, name: plant-based ground meat, name_de: pflanzliches Hackfleisch (z. B. Beyond Meat), note: "e.g. Beyond Meat"}
+  - {amount: ½, name: red onion, name_de: rote Zwiebel, note: "chopped"}
+  - {amount: 1, name: medium carrot, name_de: Karotte, note: "finely chopped"}
+  - {amount: 2, name: garlic cloves, name_de: Knoblauchzehen, note: "smashed and peeled"}
+  - {amount: 2.5, unit: dl, name: dry white wine, name_de: trockener Weisswein}
+  - {amount: 800, unit: g, name: whole San Marzano tomatoes, name_de: ganze Pelati (San Marzano), note: "1 can"}
+  - {amount: ½, unit: tsp, name: kosher salt, name_de: Salz}
+  - {name: parmesan rind, name_de: Parmesanrinde}
+  - {amount: 2, unit: stems, name: fresh basil, name_de: frischer Basilikum, unit_de: Stiele}
+  - {amount: 500, unit: g, name: fusilli, name_de: Fusilli}
+  - {amount: 90, unit: g, name: Parmigiano Reggiano, name_de: Parmigiano Reggiano, note: "freshly grated, plus more to serve"}
+steps:
+  - {title: Brown the mince, text: "Heat the oil in a large Dutch oven over medium-high heat. Add the plant-based mince and brown it for about 5 minutes, breaking it into very small pieces."}
+  - {title: Add vegetables, text: "Stir in onion, carrot and garlic and cook for 3 minutes until soft and fragrant."}
+  - {title: Deglaze, text: "Pour in the white wine, scrape up the browned bits and simmer about 5 minutes until almost fully reduced."}
+  - {title: Simmer the sauce, text: "Add the hand-crushed tomatoes, tuck in the parmesan rind and basil, and season with salt. Simmer on medium heat for 25 minutes, stirring now and then."}
+  - {title: Cook the pasta, text: "Meanwhile cook the fusilli in well-salted boiling water for 2 minutes less than the packet says, about 6 minutes. Keep 1 cup of the pasta water, then drain and rinse the pasta under cool water."}
+  - {title: Combine, text: "Toss the pasta with the sauce, loosening with pasta water as needed. Stir in the parmesan."}
+  - {title: Serve, text: "Finish with a drizzle of olive oil and more parmesan."}
