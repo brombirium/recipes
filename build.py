@@ -296,6 +296,15 @@ def eyebrow(r):
     return " · ".join(diet + course)
 
 
+THEME_HEAD = "try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}"
+TOGGLE = '<button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Dark / light"><span class="moon">☾</span><span class="sun">☀</span></button>'
+THEME_JS = """
+document.getElementById('theme-toggle').addEventListener('click',function(){
+ var d=document.documentElement,t=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=t;
+ try{localStorage.setItem('theme',t)}catch(e){}
+});
+"""
+
 SCALE_JS = """
 (function(){
 var box=document.querySelector('.scale');if(!box)return;
@@ -381,9 +390,10 @@ def render_recipe(r):
 <script type="application/ld+json">
 {json_ld(r)}
 </script>
+<script>{THEME_HEAD}</script>
 <link rel="stylesheet" href="../style.css">
 </head>
-<body><main>{hero}<article>
+<body>{TOGGLE}<main>{hero}<article>
 <p class="back"><a href="../">← {T['all']}</a></p>
 <div class="eyebrow">{e(eyebrow(r))}</div><h1>{e(r['title'])}</h1>
 <p class="meta">{e(sub).replace("@@N@@", '<span class="serves-n">' + str(r["servings"]) + "</span>")}</p>
@@ -394,7 +404,7 @@ def render_recipe(r):
 <div class="scale" data-base="{r['servings']}" data-deeplink="{e(deeplink(r))}"><span>{T['serves']}</span> <button type="button" class="step" data-d="-1" aria-label="−">−</button><output class="scale-n" aria-live="polite">{r['servings']}</output><button type="button" class="step" data-d="1" aria-label="+">+</button> <span>{T['portions']}</span></div>
 <p class="scale-note" hidden><small>{T['scaled_note']}</small></p>{ing_html}<h2>{T['method']}</h2><ol>{steps_html}</ol>{tail}
 </article></main>
-<script>{SCALE_JS}</script></body></html>
+<script>{THEME_JS}{SCALE_JS}</script></body></html>
 """
 
 
@@ -425,9 +435,10 @@ def render_index(recipes):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{X['title']}</title>
+<script>{THEME_HEAD}</script>
 <link rel="stylesheet" href="style.css">
 </head>
-<body><main><article class="index">
+<body>{TOGGLE}<main><article class="index">
 <h1>{X['title']}</h1>
 <input id="q" type="search" placeholder="{e(X['search'])}" aria-label="{e(X['search'])}" autocomplete="off">
 <div class="chips">{chips}</div>
@@ -441,7 +452,7 @@ function apply(){{const t=q.value.trim().toLowerCase().split(/\\s+/).filter(Bool
 cards.forEach(c=>{{const ok=t.every(w=>c.dataset.search.includes(w))&&[...active].every(a=>c.dataset.tags.split(' ').includes(a));c.hidden=!ok;if(ok)n++}});empty.hidden=n>0}}
 q.addEventListener('input',apply);
 chips.forEach(b=>b.addEventListener('click',()=>{{const t=b.dataset.tag;active.has(t)?active.delete(t):active.add(t);b.classList.toggle('on');apply()}}));
-</script></body></html>
+{THEME_JS}</script></body></html>
 """
 
 

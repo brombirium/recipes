@@ -72,9 +72,10 @@
   "image": "https://brombirium.github.io/recipes/images/spinach-ricotta-gnudi.png"
 }
 </script>
+<script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="../style.css">
 </head>
-<body><main><img class="hero" src="../images/spinach-ricotta-gnudi.png" alt="Spinach &amp; Ricotta Gnudi"><article>
+<body><button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Dark / light"><span class="moon">☾</span><span class="sun">☀</span></button><main><img class="hero" src="../images/spinach-ricotta-gnudi.png" alt="Spinach &amp; Ricotta Gnudi"><article>
 <p class="back"><a href="../">← All recipes</a></p>
 <div class="eyebrow">Vegetarian · Main</div><h1>Spinach &amp; Ricotta Gnudi</h1>
 <p class="meta">Brown sage butter &amp; toasted hazelnuts · Serves <span class="serves-n">2</span> · 50 min · Medium</p>
@@ -86,6 +87,11 @@
 <p class="scale-note" hidden><small>Amounts in the method are not scaled.</small></p><ul><li><span class="amt" data-lo="250" data-hi="250">250</span> g ricotta, well drained</li><li><span class="amt" data-lo="200" data-hi="200">200</span> g fresh spinach, or 100 g frozen</li><li><span class="amt" data-lo="1" data-hi="1">1</span> egg yolk</li><li><span class="amt" data-lo="35" data-hi="35">35</span> g grated vegetarian hard cheese</li><li><span class="amt" data-lo="40" data-hi="40">40</span> g plain flour, plus extra for shaping</li><li><span class="amt" data-lo="0.25" data-hi="0.25">¼</span> tsp grated nutmeg</li><li>salt</li><li>black pepper</li><li><span class="amt" data-lo="50" data-hi="50">50</span> g unsalted butter</li><li><span class="amt" data-lo="8" data-hi="10">8–10</span> fresh sage leaves</li><li><span class="amt" data-lo="25" data-hi="25">25</span> g hazelnuts, roughly chopped</li><li><span class="amt" data-lo="0.5" data-hi="0.5">½</span> lemon, zest and juice</li><li>extra vegetarian hard cheese to serve</li></ul><h2>Method</h2><ol><li><strong>Drain ricotta.</strong> If wet, drain in a sieve for 15–20 minutes.</li><li><strong>Prepare spinach.</strong> Wilt in a pan with a splash of water for 2–3 minutes. Cool, squeeze very dry and chop finely.</li><li><strong>Mix.</strong> Combine ricotta, spinach, yolk, cheese, nutmeg, salt and pepper. Fold in flour. Mixture should be soft but scoopable; chill 10 minutes if needed.</li><li><strong>Shape and test.</strong> With floured hands, shape 10–12 small oval dumplings. Test one in gently simmering salted water. If it falls apart, add 1 tbsp flour to the rest.</li><li><strong>Toast nuts.</strong> Toast hazelnuts in a dry pan for 3–4 minutes, then set aside.</li><li><strong>Poach.</strong> Simmer gnudi gently in batches for about 3–4 minutes, until floating and set. Lift out with a slotted spoon.</li><li><strong>Brown butter.</strong> Melt butter in a frying pan with sage until nutty and golden-brown, about 2–4 minutes. Watch carefully.</li><li><strong>Finish.</strong> Coat gnudi gently in sage butter for 30–60 seconds. Add lemon zest and a few drops of juice; top with nuts, cheese and pepper.</li></ol><p><strong>Tips:</strong> Dry spinach thoroughly; use as little flour as possible for light gnudi. Shape up to 4 hours ahead and refrigerate on a floured tray. Serve with a simple green salad.</p><p><small>For a strictly vegetarian meal, choose hard cheese made with vegetarian/microbial rennet. The image is AI-generated.</small></p>
 </article></main>
 <script>
+document.getElementById('theme-toggle').addEventListener('click',function(){
+ var d=document.documentElement,t=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=t;
+ try{localStorage.setItem('theme',t)}catch(e){}
+});
+
 (function(){
 var box=document.querySelector('.scale');if(!box)return;
 var base=+box.dataset.base,n=base,out=box.querySelector('.scale-n'),note=document.querySelector('.scale-note'),

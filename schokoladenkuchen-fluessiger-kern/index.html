@@ -52,9 +52,10 @@
   "recipeCategory": "Dessert"
 }
 </script>
+<script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="../style.css">
 </head>
-<body><main><div class="hero placeholder" role="img" aria-label="Noch kein Foto"><span>Schokoladenkuchen mit flüssigem Kern</span></div><article>
+<body><button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Dark / light"><span class="moon">☾</span><span class="sun">☀</span></button><main><div class="hero placeholder" role="img" aria-label="Noch kein Foto"><span>Schokoladenkuchen mit flüssigem Kern</span></div><article>
 <p class="back"><a href="../">← Alle Rezepte</a></p>
 <div class="eyebrow">Vegetarisch · Dessert · Backen</div><h1>Schokoladenkuchen mit flüssigem Kern</h1>
 <p class="meta">Schokoküchlein mit Doppelrahm · Für <span class="serves-n">6</span> · 1 h 2 Min. · Einfach</p>
@@ -66,6 +67,11 @@
 <p class="scale-note" hidden><small>Mengen in der Zubereitung werden nicht angepasst.</small></p><ul><li><span class="amt" data-lo="170" data-hi="170">170</span> g Bitterschokolade</li><li><span class="amt" data-lo="225" data-hi="225">225</span> g Butter</li><li><span class="amt" data-lo="6" data-hi="6">6</span> Eier</li><li><span class="amt" data-lo="90" data-hi="90">90</span> g Mehl</li><li><span class="amt" data-lo="225" data-hi="225">225</span> g Zucker</li><li>Butter, für die Förmchen</li></ul><h2>Zubereitung</h2><ol><li><strong>Schmelzen.</strong> Schokolade und Butter im Wasserbad schmelzen.</li><li><strong>Mischen.</strong> Eier und Zucker verrühren und unter die Schoko-Butter-Mischung rühren. Das Mehl dazugeben und alles glatt vermengen.</li><li><strong>Kühlen.</strong> Den Teig mindestens 30 Minuten im Kühlschrank kühl stellen. Länger geht auch, der Teig lässt sich gut im Voraus zubereiten.</li><li><strong>Backen.</strong> Förmchen ausbuttern und den Teig einfüllen. Bei 210 °C 8–12 Minuten backen, je nach Grösse der Förmchen. Die Mitte muss flüssig bleiben.</li><li><strong>Servieren.</strong> Mit Doppelrahm servieren.</li></ol><p><strong>Tipps:</strong> Passt gut zu Doppelrahm oder Vanilleglace.</p><p><small>Angepasst von <a href="https://www.gaultmillau.ch/atelier-caminada/schokoladenkuchen-mit-flussigem-kern-170619" rel="noopener">gaultmillau.ch</a></small></p>
 </article></main>
 <script>
+document.getElementById('theme-toggle').addEventListener('click',function(){
+ var d=document.documentElement,t=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=t;
+ try{localStorage.setItem('theme',t)}catch(e){}
+});
+
 (function(){
 var box=document.querySelector('.scale');if(!box)return;
 var base=+box.dataset.base,n=base,out=box.querySelector('.scale-n'),note=document.querySelector('.scale-note'),

@@ -5,9 +5,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Recipes</title>
+<script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="style.css">
 </head>
-<body><main><article class="index">
+<body><button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Dark / light"><span class="moon">☾</span><span class="sun">☀</span></button><main><article class="index">
 <h1>Recipes</h1>
 <input id="q" type="search" placeholder="Search recipes, ingredients, tags…" aria-label="Search recipes, ingredients, tags…" autocomplete="off">
 <div class="chips"><button type="button" class="chip" data-tag="main">Main</button><button type="button" class="chip" data-tag="baking">Baking</button><button type="button" class="chip" data-tag="dessert">Dessert</button><button type="button" class="chip" data-tag="vegetarian">Vegetarian</button></div>
@@ -21,4 +22,9 @@ function apply(){const t=q.value.trim().toLowerCase().split(/\s+/).filter(Boolea
 cards.forEach(c=>{const ok=t.every(w=>c.dataset.search.includes(w))&&[...active].every(a=>c.dataset.tags.split(' ').includes(a));c.hidden=!ok;if(ok)n++});empty.hidden=n>0}
 q.addEventListener('input',apply);
 chips.forEach(b=>b.addEventListener('click',()=>{const t=b.dataset.tag;active.has(t)?active.delete(t):active.add(t);b.classList.toggle('on');apply()}));
+
+document.getElementById('theme-toggle').addEventListener('click',function(){
+ var d=document.documentElement,t=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=t;
+ try{localStorage.setItem('theme',t)}catch(e){}
+});
 </script></body></html>
