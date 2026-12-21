@@ -90,7 +90,7 @@ def load_recipe(path: Path) -> dict:
         raise RecipeError("top level must be a mapping")
 
     errs = []
-    allowed = {"id", "lang", "title", "subtitle", "description", "servings", "prep_min", "cook_min",
+    allowed = {"id", "lang", "title", "subtitle", "description", "servings", "prep_min", "cook_min", "rest_min",
                "difficulty", "tags", "ingredients", "steps", "tips", "notes", "source", "image_credit"}
     for k in r:
         if k not in allowed:
@@ -107,7 +107,9 @@ def load_recipe(path: Path) -> dict:
         errs.append(f"id '{r['id']}' must match the filename '{path.stem}'")
     if r["lang"] not in UI:
         errs.append(f"lang must be one of {sorted(UI)}")
-    for k in ("servings", "prep_min", "cook_min"):
+    for k in ("servings", "prep_min", "cook_min", "rest_min"):
+        if k not in r and k == "rest_min":
+            continue
         if not isinstance(r[k], int) or isinstance(r[k], bool) or r[k] < 0:
             errs.append(f"{k} must be a non-negative integer")
     if r.get("difficulty") not in (None, "easy", "medium", "hard"):
@@ -167,7 +169,7 @@ def load_recipe(path: Path) -> dict:
         raise RecipeError("; ".join(errs))
 
     r["_groups"], r["_flat"], r["_steps"] = groups, flat, steps
-    r["total_min"] = r["prep_min"] + r["cook_min"]
+    r["total_min"] = r["prep_min"] + r["cook_min"] + r.get("rest_min", 0)
     r["_tags"] = list(r.get("tags") or []) + (["quick"] if r["total_min"] <= QUICK_MAX_MIN else [])
     r["_image"] = next((p for ext in IMAGE_EXTS if (p := ROOT / "images" / f"{r['id']}{ext}").exists()), None)
     return r

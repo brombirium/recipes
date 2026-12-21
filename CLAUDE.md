@@ -18,7 +18,7 @@ The user gives a URL or pastes a recipe in chat. Then:
 - **Copyright.** Never copy method text verbatim. Rewrite it concisely in our own words in one consistent style: short steps with a bold lead word (`title`). For recipes from a URL set `source:` (shown as "Adapted from …"). No photos or intro text from the source. Recipes typed in by the user have no `source`.
 - **Images.** No AI-generated images (the gnudi one is a grandfathered exception, see `image_credit`). The user supplies photos: `images/<id>.jpg` (or `.jpeg`, `.png`, `.webp`), ideally 16:9. The build picks them up by filename, with no YAML edit needed. Without one, the page shows a styled placeholder.
 - **Tags** come from the controlled vocabulary `TAGS` in build.py; unknown tags fail the build. `quick` is derived (total ≤ 30 min), so don't set it. Add a new allowed tag in build.py first.
-- **Required fields:** `id, lang, title, servings, prep_min, cook_min, ingredients, steps`. Optional: `subtitle, description, difficulty (easy|medium|hard), tags, tips, notes, source, image_credit`. Ingredients may be grouped: `{group: "Sauce", items: [...]}`.
+- **Required fields:** `id, lang, title, servings, prep_min, cook_min, ingredients, steps`. Optional: `rest_min` (chilling/resting time; counts towards total), `subtitle, description, difficulty (easy|medium|hard), tags, tips, notes, source, image_credit`. Ingredients may be grouped: `{group: "Sauce", items: [...]}`.
 - Units are metric. Use unicode fractions (¼ ½) in `amount`; the JSON-LD converts them to `1/4`.
 
 ## Layout
