@@ -1,0 +1,22 @@
+id: tarte-tomate
+lang: de
+title: Tarte Tomate
+subtitle: Blätterteig mit Senf, Tomaten und Parmesan
+description: Knuspriger Blätterteig, dünn mit Senf bestrichen, mit Tomatenscheiben belegt und mit Kräutern und Parmesan überbacken.
+servings: 4
+prep_min: 15
+cook_min: 25
+difficulty: easy
+tags: [main, vegetarian]
+ingredients:
+  - {amount: 1, name: rechteckiger Blätterteig, note: "ca. 270 g, ausgewallt"}
+  - {amount: 2, unit: EL, name: Senf}
+  - {amount: 4, name: grosse reife Tomaten, note: "in Scheiben"}
+  - {amount: 1, unit: TL, name: italienische Kräuter, note: "getrocknet"}
+  - {amount: 40, unit: g, name: Parmesan, note: "gerieben"}
+steps:
+  - {title: Vorheizen, text: "Den Ofen auf 200 °C Ober-/Unterhitze vorheizen. Den Blätterteig samt Backpapier auf ein Blech legen."}
+  - {title: Bestreichen, text: "Den Teig dünn mit Senf bestreichen, dabei einen schmalen Rand frei lassen."}
+  - {title: Belegen, text: "Die Tomaten in Scheiben schneiden und dachziegelartig auf den Teig legen."}
+  - {title: Würzen, text: "Mit den Kräutern und dem Parmesan bestreuen."}
+  - {title: Backen, text: "25–30 Minuten in der Ofenmitte backen, bis der Rand aufgegangen und goldbraun ist und der Boden knusprig wirkt."}
