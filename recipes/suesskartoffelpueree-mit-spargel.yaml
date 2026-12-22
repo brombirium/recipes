@@ -27,7 +27,7 @@ ingredients:
       - {amount: 150, unit: g, name: saure Sahne (Sauerrahm)}
       - {amount: 1, unit: kleine Handvoll, name: Cashewkerne}
 steps:
-  - {title: Süsskartoffeln backen, text: "Den Ofen auf 200 °C vorheizen. Die Süsskartoffeln halbieren und etwa 30 Minuten backen, bis sie weich sind."}
+  - {title: Süsskartoffeln backen, text: "Den Ofen auf 200 °C Umluft vorheizen. Die Süsskartoffeln halbieren und etwa 30 Minuten backen, bis sie weich sind."}
   - {title: Knoblauchcreme, text: "Den Knoblauch schälen, zur sauren Sahne pressen und gut verrühren. Mit Salz und Pfeffer würzen und kühl stellen."}
   - {title: Gemüse vorbereiten, text: "Die Zwiebel schälen und fein würfeln. Den Spargel waschen, trocken tupfen, im unteren Drittel schälen, die holzigen Enden grosszügig abschneiden und die Stangen schräg in etwa 3 cm lange Stücke schneiden. Kirschtomaten und Oliven halbieren. Den Dill abbrausen, trocken tupfen und etwas kleiner zupfen."}
   - {title: Zwiebel andünsten, text: "2 EL Kokosöl in einer Pfanne erhitzen und die Zwiebelwürfel bei kleiner bis mittlerer Hitze 3–4 Minuten glasig dünsten."}
