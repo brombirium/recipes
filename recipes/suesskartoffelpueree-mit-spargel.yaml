@@ -1,0 +1,36 @@
+id: suesskartoffelpueree-mit-spargel
+lang: de
+title: Süsskartoffelpüree mit gebratenem Spargel
+subtitle: Mit Knoblauchcreme, Oliven und Cashews
+description: Ofengebackenes Süsskartoffelpüree mit gebratenem grünem Spargel, Kirschtomaten, Oliven, Dill und Knoblauchcreme.
+servings: 1
+prep_min: 20
+cook_min: 30
+difficulty: easy
+tags: [main, vegetarian]
+notes: Nach einem Kochbuchrezept (S. 28), mit eigenen Anpassungen. Süsskartoffeln werden gebacken statt gekocht, die Knoblauchcreme wird zuerst gemacht.
+ingredients:
+  - group: Püree und Gemüse
+    items:
+      - {amount: 400, unit: g, name: Süsskartoffeln}
+      - {amount: 1, name: kleine rote Zwiebel}
+      - {amount: 10, name: grüne Spargelstangen}
+      - {amount: 10, name: Kirschtomaten}
+      - {amount: 10, name: schwarze Oliven, note: "entsteint"}
+      - {amount: ½, unit: Handvoll, name: Dillspitzen}
+      - {amount: 3, unit: EL, name: Kokosöl, note: "ersatzweise anderes Pflanzenöl"}
+      - {name: Salz}
+      - {name: Pfeffer}
+  - group: Knoblauchcreme und Topping
+    items:
+      - {amount: 2, name: Knoblauchzehen}
+      - {amount: 150, unit: g, name: saure Sahne (Sauerrahm)}
+      - {amount: 1, unit: kleine Handvoll, name: Cashewkerne}
+steps:
+  - {title: Süsskartoffeln backen, text: "Den Ofen auf 200 °C vorheizen. Die Süsskartoffeln halbieren und etwa 30 Minuten backen, bis sie weich sind."}
+  - {title: Knoblauchcreme, text: "Den Knoblauch schälen, zur sauren Sahne pressen und gut verrühren. Mit Salz und Pfeffer würzen und kühl stellen."}
+  - {title: Gemüse vorbereiten, text: "Die Zwiebel schälen und fein würfeln. Den Spargel waschen, trocken tupfen, im unteren Drittel schälen, die holzigen Enden grosszügig abschneiden und die Stangen schräg in etwa 3 cm lange Stücke schneiden. Kirschtomaten und Oliven halbieren. Den Dill abbrausen, trocken tupfen und etwas kleiner zupfen."}
+  - {title: Zwiebel andünsten, text: "2 EL Kokosöl in einer Pfanne erhitzen und die Zwiebelwürfel bei kleiner bis mittlerer Hitze 3–4 Minuten glasig dünsten."}
+  - {title: Spargel braten, text: "Die Spargelstücke zugeben und 5–7 Minuten mitdünsten, bis sie leicht Farbe annehmen. Oliven, Tomaten und Dill zufügen, kurz miterhitzen und mit Salz und Pfeffer abschmecken."}
+  - {title: Püree, text: "Die gebackenen Süsskartoffeln mit einer Gabel zerdrücken, das restliche EL Kokosöl untermischen und mit Salz und Pfeffer abschmecken."}
+  - {title: Anrichten, text: "Püree, Spargelgemüse und Knoblauchcreme auf einem Teller anrichten. Die Cashewkerne grob hacken und darüberstreuen."}
