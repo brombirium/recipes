@@ -11,7 +11,7 @@ tags: [starter, vegetarian]
 ingredients:
   - group: Alle Varianten
     items:
-      - {amount: 12, name: Eier, note: "hartgekocht, 4 pro Variante"}
+      - {amount: 12, name: Eier, note: "hartgekocht, je ⅓ pro Variante"}
   - group: Schweizer Art
     items:
       - {amount: 2, unit: EL, name: Mayonnaise}
